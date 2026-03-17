@@ -11,11 +11,12 @@ st.header("Welcome to my Streamlit app")
 #     st.write("Name:", name)
 #     st.write("Age:", age)
 #     st.write("Rating ", rating)
-spoken_languages=st.selectbox("Select the languages you speak",["English","Spanish","French","German","Chinese"])
-#st.write("favorite languages:", spoken_languages)
 
-languages=st.multiselect("Select your favorite programming languages",["Python","JavaScript","Java","C++","Go"])
-st.write("Your favorite programming languages are:", languages)
+# spoken_languages=st.selectbox("Select the languages you speak",["English","Spanish","French","German","Chinese"])
+# #st.write("favorite languages:", spoken_languages)
+
+# languages=st.multiselect("Select your favorite programming languages",["Python","JavaScript","Java","C++","Go"])
+# st.write("Your favorite programming languages are:", languages)
 
 # st.write("This is a simple Streamlit application to demonstrate how to use Streamlit for building interactive web apps.")
 # st.subheader("Features")
@@ -44,4 +45,5 @@ st.write("Your favorite programming languages are:", languages)
 
 # value=st.slider("Select a value:", min_value=0, max_value=100)
 # st.write(f"You selected: {value}")
+
 
